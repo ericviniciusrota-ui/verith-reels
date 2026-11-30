@@ -1,0 +1,35 @@
+{
+ "narration": [
+  [
+   0.3,
+   3.4,
+   "f",
+   "O paciente pergunta o preço… você manda o valor… e ele some?"
+  ],
+  [
+   4.2,
+   4.4,
+   "m",
+   "[serious] Valor solto, sem contexto, quase sempre vira silêncio."
+  ],
+  [
+   9.0,
+   4.8,
+   "f",
+   "A Vérith explica o que está incluso, tira a dúvida e já oferece um horário de avaliação."
+  ],
+  [
+   14.2,
+   4.4,
+   "m",
+   "[cheerful] O paciente sai da conversa com consulta marcada, não só com um número."
+  ],
+  [
+   19.0,
+   6.8,
+   "f",
+   "[excited] Responda preço do jeito certo, na hora. Conheça a Vérith pelo link da bio!"
+  ]
+ ],
+ "music": 0.14
+}
