@@ -1,0 +1,35 @@
+{
+ "narration": [
+  [
+   0.3,
+   3.4,
+   "f",
+   "Seu anúncio trouxe um lead às duas da manhã. Quem respondeu?"
+  ],
+  [
+   4.1,
+   4.4,
+   "m",
+   "[serious] Quem chega pelo anúncio quer resposta agora, não amanhã às nove."
+  ],
+  [
+   9.0,
+   4.6,
+   "f",
+   "A Vérith responde em segundos, tira a dúvida e já oferece um horário."
+  ],
+  [
+   14.0,
+   4.4,
+   "m",
+   "[cheerful] Você acorda com o paciente agendado, não com uma mensagem esquecida."
+  ],
+  [
+   18.9,
+   6.6,
+   "f",
+   "[excited] Seu anúncio trabalhando a noite toda. Conheça a Vérith pelo link da bio!"
+  ]
+ ],
+ "music": 0.14
+}

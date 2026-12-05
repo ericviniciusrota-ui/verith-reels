@@ -1,0 +1,35 @@
+{
+ "narration": [
+  [
+   0.3,
+   3.4,
+   "f",
+   "Horário reservado, cadeira pronta… e o paciente não apareceu."
+  ],
+  [
+   4.1,
+   4.4,
+   "m",
+   "[serious] Falta sem aviso é horário perdido que não volta."
+  ],
+  [
+   9.0,
+   4.6,
+   "f",
+   "A Vérith manda o lembrete um dia antes e no dia da consulta, sozinha."
+  ],
+  [
+   14.0,
+   4.4,
+   "m",
+   "[cheerful] O paciente confirma, ou avisa a tempo de você encaixar outro."
+  ],
+  [
+   18.9,
+   6.6,
+   "f",
+   "[excited] Menos cadeira vazia, sem ninguém ligar pra confirmar. Conheça a Vérith pelo link da bio!"
+  ]
+ ],
+ "music": 0.14
+}
